@@ -1,0 +1,27 @@
+# Базовое наложение
+go run ./cmd/cli/main.go \
+    --video="input_video.mp4" \
+    --audio="background_music.mp3" \
+    --output="result.mp4"
+
+# С регулировкой громкости (50%)
+go run ./cmd/cli/main.go \
+    --video="video.mp4" \
+    --audio="music.mp3" \
+    --output="output.mp4" \
+    --volume=0.5
+
+# С началом и длительностью
+go run ./cmd/cli/main.go \
+    --video="video.mp4" \
+    --audio="audio.mp3" \
+    --output="output.mp4" \
+    --start="00:01:30" \
+    --duration="00:02:00"
+
+# Только последние 30 секунд видео
+go run ./cmd/cli/main.go \
+    --video="video.mp4" \
+    --audio="music.mp3" \
+    --output="short_version.mp4" \
+    --duration="30"
